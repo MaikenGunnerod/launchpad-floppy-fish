@@ -1,0 +1,48 @@
+{
+    "name": "Sloppy fish",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0",
+        "arcade-cabinet": "github:LeikGames/arcade-makecode-api#v0.1.0"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.33",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "languageRestriction": "javascript-only",
+    "palette": [
+        "#000000",
+        "#2392FB",
+        "#1C56CA",
+        "#000000",
+        "#2B68E3",
+        "#1A7FEA",
+        "#2B68E3",
+        "#FFFFFF",
+        "#FFFFFF",
+        "#B14343",
+        "#2392FB",
+        "#1C56CA",
+        "#000000",
+        "#419FBE",
+        "#FF8135",
+        "#FFFFFF"
+    ]
+}

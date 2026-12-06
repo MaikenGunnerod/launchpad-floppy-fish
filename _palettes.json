@@ -1,0 +1,28 @@
+{
+    "nextPaletteID": 2,
+    "palettes": {
+        "custom1": {
+            "id": "custom1",
+            "name": "Sloppy Fish",
+            "colors": [
+                "#000000",
+                "#2392FB",
+                "#1C56CA",
+                "#000000",
+                "#2B68E3",
+                "#1A7FEA",
+                "#2B68E3",
+                "#FFFFFF",
+                "#FFFFFF",
+                "#B14343",
+                "#2392FB",
+                "#1C56CA",
+                "#000000",
+                "#419FBE",
+                "#FF8135",
+                "#FFFFFF"
+            ],
+            "custom": true
+        }
+    }
+}
