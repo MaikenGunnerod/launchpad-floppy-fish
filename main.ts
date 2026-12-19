@@ -27,37 +27,36 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     playerSprite.vy = -150;
     gameStarted = true;
     textStart.destroy();
+    music.play(music.melodyPlayable(music.thump), music.PlaybackMode.InBackground)
 })
 
 // game over when obstacle is hit
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Projectile, function (sprite: Sprite, otherSprite: Sprite) {
+    music.play(music.melodyPlayable(music.pewPew), music.PlaybackMode.UntilDone)
     cabinet.gameOver(info.score())
-
-    let gameOverSprite = sprites.create(assets.image`gameOver`, SpriteKind.Text);
 })
 
-game.onUpdateInterval(1500, function() {
+game.onUpdateInterval(1500, function () {
     if (gameStarted) {
-    // create obstacles
-    let randomImage = obstacleImages[randint(0, obstacleImages.length - 1)];
-    let obstacle = sprites.createProjectileFromSide(randomImage, -60, 0);
-    let obstacleOffset = randint(35, 200);
-    obstacle.setPosition(325, obstacleOffset);
+        // create obstacles
+        let randomImage = obstacleImages[randint(0, obstacleImages.length - 1)];
+        let obstacle = sprites.createProjectileFromSide(randomImage, -60, 0);
+        let obstacleOffset = randint(35, 200);
+        obstacle.setPosition(325, obstacleOffset);
 
-    // increase score
-    info.changeScoreBy(1);
+        // increase score
+        info.changeScoreBy(1);
     }
 })
 
 game.onUpdate(function () {
-if (gameStarted) {
-    // continuous falling
-    playerSprite.vy += 10;
-}
+    if (gameStarted) {
+        // continuous falling
+        playerSprite.vy += 10;
+    }
     // game over when player is outside bounds
     if (playerSprite.top < -8 || playerSprite.bottom > 248) {
-        game.gameOver(true);
+        music.play(music.melodyPlayable(music.pewPew), music.PlaybackMode.UntilDone)
+        cabinet.gameOver(info.score())
     }
 })
-
-  
